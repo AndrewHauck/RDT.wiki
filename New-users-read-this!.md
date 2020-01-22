@@ -4,7 +4,7 @@ All new users please read this guide on how the repo should be used. This guide 
 1. Every board gets a branch. When beginning a new PCB project, please create a branch for that board
 2. Work done on the board should be committed to the board's branch during development
 3. When a board revision is complete, merge that branch back to master 
-## Symbols & Footprints
+### Symbols & Footprints
 When adding new KiCAD symbols and footprints to the repo, place files in the "Symbols" or "Footprints" folders in the root directory and commit to master branch
 
 # Code development
