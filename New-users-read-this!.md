@@ -9,5 +9,7 @@ All new users please read this guide on how the repo should be used. This guide 
 *under construction*
 
 # Code development
-*under construction*
+1. Individual projects get a branch. At the start of a project, create a branch and do all work on that code in its branch
+2. When a version is completed, create a pull request into master with details on the version number and features
+
 
