@@ -1,2 +1,2 @@
 # What is it
-The "IgniterUI" is a bunch of python files that create a Graphical User Interface (GUI) for controlling and monitoring the team's torch igniter and test stand. Most of the code, and this version of the wiki page, was written by Thomas Francois [KXØSTL] (ver. Feb 12, 2020)
+The "IgniterUI" is a bunch of python files that create a Graphical User Interface (GUI) for controlling and monitoring the team's torch igniter and test stand. Most of the raw code, and this version of the wiki page of the UI, was written by Thomas Francois [KXØSTL] (ver. Feb 12, 2020)
