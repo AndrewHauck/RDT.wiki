@@ -1,3 +1,5 @@
+# Intro
+This is the main file of the IgniterUI. Ideally, this file should be stipped down to only the directing of the program's elements, and shouldn't have a bunch of data managing "cluttering up" the code. It is intended to be very straight forward in the sense of: If this event is what's triggered, then this stuff happens. Everything else that's "under the hood" type of code, should be moved to another file and referenced. Most of the raw code, and this version of the wiki page of the UI, was written by Thomas Francois [KXØSTL] (ver. Feb 12, 2020)
 # Imports
 The python packages needed by IgniterUI are listed here. These include other python packages, as well as our own .py files located in the GSModules folder. You can learn more about [installing packages here.](https://packaging.python.org/tutorials/installing-packages/)
 # Global Variables
