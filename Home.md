@@ -1,6 +1,6 @@
 Welcome to the LRDT wiki!
 
-## [Introduction to the RDT Repository](https://github.com/AndrewHauck/RDT/wiki/New-users-read-this!) -Andrew Hauck
+## [Introduction to the RDT Repository](https://github.com/AndrewHauck/RDT/wiki/New-users-read-this!) -Andrew Hauck [AE0HU]
 
 ## Igniter Circuit Board
 * Igniter Circuit Overview
