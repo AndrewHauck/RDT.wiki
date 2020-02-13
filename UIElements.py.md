@@ -13,7 +13,7 @@ Usually this coding layout gets uncomfortably wide on a screen so some new lines
 The best way to really understand PySimpleGUI would be to read the cookbook. It's a monster, but the data is all there. Most items to be placed on a UI include the many of the following common parameters:
 * Value: This is the "string" that stands alone in these definitions, usually used as text on a button, text box, or menu item
 * Size: Tuple of two values to override the auto sizing that PySimpleGUI does for items.
-* Key: This is the "name" of the UI element. When referring to a UI element, use the line "window.FindElement("NAME_OF_ITEM")." In the main loop of the program, the variable "event" will contain the key of the element that was triggered. Just search for the keyword in the event variable to cause something to happen.
+* Key: This is the "name" of the UI element. When referring to a UI element, use the line "window.Element("NAME_OF_ITEM")." In the main loop of the program, the variable "event" will contain the key of the element that was triggered. Just search for the keyword in the event variable to cause something to happen.
 > It's handy to give similar items the same base name, and append a number to the end for referencing/updating within a loop. For example, the stage buttons are given the key "STAGE" + str(#). To check for a certain button, search for the string "STAGE" and start working from there.
 # Common PySimpleGUI Elements
 Here are some of the most common UI elements, and the main ones you'll want to become familiar with:
